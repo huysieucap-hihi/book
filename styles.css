@@ -1,0 +1,12 @@
+:root{
+  --bg: #0b0d12; --text: #e9eef7; --primary: #5b8cff; --accent: #ffd166;
+}
+body{margin:0;font-family:"Plus Jakarta Sans",sans-serif;background:var(--bg);color:var(--text)}
+.topbar{background:linear-gradient(90deg,rgba(91,140,255,.25),rgba(255,209,102,.25));text-align:center;padding:8px}
+.header{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.container{width:min(1200px,92%);margin:auto}
+.logo{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-weight:800}
+.logo svg{width:28px;height:28px;fill:var(--accent)}
+.hero{padding:40px 0}
+.hero__title{font-size:2rem}
+.hero__title span{color:var(--accent)}
